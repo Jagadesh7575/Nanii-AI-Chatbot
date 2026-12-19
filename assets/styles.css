@@ -1,0 +1,75 @@
+/* AI Chatbot 2.0 - Premium Dark Theme (Lightweight for M1) */
+
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stApp {
+    background-color: #0b0f19;
+    color: #e2e8f0;
+}
+
+.main .block-container {
+    padding-top: 1.75rem;
+    padding-bottom: 2.5rem;
+    max-width: 820px;
+}
+
+/* Welcome Card */
+.welcome-hero {
+    background: linear-gradient(135deg, #111827 0%, #1e293b 100%);
+    border: 1px solid #2d3748;
+    border-radius: 16px;
+    padding: 2rem;
+    margin: 1rem 0 1.5rem 0;
+    animation: fadeInSlide 0.45s ease-out;
+}
+
+.welcome-greeting {
+    font-size: 1.85rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #60a5fa, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.4rem;
+}
+
+.welcome-subtitle {
+    font-size: 0.95rem;
+    color: #94a3b8;
+    margin-bottom: 1.1rem;
+}
+
+.welcome-body {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+/* Message styling */
+[data-testid="stChatMessage"] {
+    background-color: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    padding: 0.85rem 1.1rem;
+    margin-bottom: 0.65rem;
+}
+
+.msg-meta {
+    font-size: 0.72rem;
+    color: #64748b;
+    margin-top: 0.35rem;
+}
+
+/* Sidebar polish */
+[data-testid="stSidebar"] {
+    background-color: #0f172a;
+    border-right: 1px solid #1e293b;
+}

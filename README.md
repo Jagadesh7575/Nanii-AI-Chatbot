@@ -1,119 +1,79 @@
-# Python Chatbot
+# 🤖 Nanii AI — Your Personal AI Assistant
 
-An intelligent, multi-turn AI chatbot built with **Python**, **Streamlit**, and the **Google Gemini API** (`google-genai` SDK).
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Active-success" />
+  <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey" />
+</p>
 
----
-
-## Project Objectives
-
-- Build a clean, beginner-friendly conversational AI application in Python.
-- Integrate the official Google GenAI Python SDK (`google-genai`) using a Gemini Flash model (`gemini-3.5-flash-lite`).
-- Maintain multi-turn conversation context using Streamlit session state.
-- Securely manage the `GEMINI_API_KEY` using `.env` and `python-dotenv`.
-- Provide a modern, responsive web interface with clear error handling and validation.
-
----
-
-## Technology Stack
-
-- **Language:** Python 3.10+ (tested on Python 3.14.2 on macOS)
-- **AI Engine:** Google Gemini API (`gemini-3.5-flash-lite`)
-- **AI SDK:** `google-genai`
-- **Frontend:** `streamlit`
-- **Environment Management:** `python-dotenv`
+<p align="center">
+  <b>Your Smart Companion, Always Ready.</b>
+</p>
 
 ---
 
-## Project Structure
+## 🌟 About Nanii
 
-```text
-python_chatbot/
-│
-├── venv/               # Python virtual environment
-├── app.py              # Main Streamlit chatbot application
-├── .env                # Local environment variables (excluded from Git)
-├── .gitignore          # Git ignore rules
-├── requirements.txt    # Project dependencies
-└── README.md           # Project documentation
-```
+**Nanii AI** is a personal AI chatbot developed using Python, Streamlit, and Google's Gemini API.
+
+It is designed to provide an intuitive conversational experience through a modern interface, intelligent AI responses, and personalized interactions.
+
+Whether you want to learn something new, solve problems, explore programming, or simply have a conversation, Nanii is ready to assist.
+
+The goal is to build a lightweight, intelligent, and user-friendly personal AI assistant.
 
 ---
 
-## Setup & Installation (macOS)
+## ✨ Features
 
-### 1. Prerequisites
+### 🤖 Intelligent AI Conversations
+- Google Gemini-powered responses (`gemini-3.5-flash-lite` / `gemini-3.5-flash`).
+- Natural-language conversations with streaming output.
+- Multi-turn conversation support & context-aware interactions.
+- Assistance with programming, learning, research, and general questions.
 
-- Python 3.10 or higher installed on macOS
-- A Google Gemini API key from [Google AI Studio](https://aistudio.google.com/)
+### 👋 Personalized Welcome Experience
+- Automatically welcomes users when a new session starts.
+- Time-based greetings (`Good morning!`, `Good afternoon!`, `Good evening!`, `Hello!`).
+- Personalized assistant introduction and quick-start prompts.
 
-### 2. Navigate to the Project Folder
+### 🎨 User Interface & Advanced Features
+- Modern dark-themed Streamlit interface.
+- Dedicated sidebar with saved conversations (create, switch, rename, delete).
+- Document understanding for `.pdf`, `.txt`, `.csv`, `.py`, `.md`, and `.json` files.
+- Optional voice input and browser-native Text-to-Speech.
+- Markdown chat export and response regeneration.
+
+### 🔐 API Security
+- Secure Gemini API key configuration via `.env` and `python-dotenv`.
+- API credentials and local conversation data excluded from version control via `.gitignore`.
+
+### ⚡ Performance
+- Lightweight Python architecture.
+- Designed for smooth performance on MacBook Air M1 (8GB RAM) with minimal memory and CPU overhead.
+
+---
+
+## 🛠️ Setup & Installation (macOS)
 
 ```bash
 cd /Users/jagadesh/python_chatbot
-```
-
-### 3. Create and Activate the Virtual Environment
-
-If `venv` does not already exist:
-
-```bash
-python3 -m venv venv
-```
-
-Activate the virtual environment:
-
-```bash
 source venv/bin/activate
-```
-
-### 4. Install Dependencies
-
-```bash
 pip install -r requirements.txt
 ```
 
-### 5. Configure the Gemini API Key
-
-Create or edit the `.env` file in the project root and add your API key:
+Add your Gemini API key to `.env`:
 
 ```env
 GEMINI_API_KEY=YOUR_API_KEY_HERE
 ```
 
-> **Security Note:** Never commit `.env` to version control or hardcode your API key in `app.py`. The `.gitignore` file is configured to exclude `.env` automatically.
-
 ---
 
-## Running the Chatbot
-
-With the virtual environment activated, run:
+## 🚀 Running Nanii AI
 
 ```bash
 streamlit run app.py
 ```
-
-Streamlit will start a local server and open the chatbot in your default web browser (usually at `http://localhost:8501`).
-
----
-
-## Features & Functionality
-
-- **Multi-turn Conversations:** Remembers previous messages in the current session so you can ask follow-up questions naturally.
-- **Welcome Screen:** Displays a clean introduction and example prompts when starting a new chat.
-- **Chat Reset:** Click **Reset Chat** in the sidebar to clear the conversation history and start fresh.
-- **Loading Indicator:** Shows a spinner while Gemini generates a response.
-- **Input Validation:** Prevents sending empty or whitespace-only messages.
-- **API Key Detection:** Checks for `GEMINI_API_KEY` on startup and shows setup instructions if it is missing.
-- **Graceful Error Handling:** Catches API and network errors and displays clear messages without crashing.
-
----
-
-## Common Errors & Solutions
-
-| Error / Issue | Cause | Solution |
-| --- | --- | --- |
-| **API Key: Missing** in sidebar | `.env` is missing, empty, or still set to `YOUR_API_KEY_HERE`. | Add your real key to `.env` as `GEMINI_API_KEY=...` and refresh the app. |
-| `ModuleNotFoundError: No module named 'google'` | Virtual environment is not activated or dependencies are not installed. | Run `source venv/bin/activate` and `pip install -r requirements.txt`. |
-| `Gemini API error` / `403` / `401` | Invalid or expired API key, or Gemini API not enabled. | Verify your key in Google AI Studio and update `.env`. |
-| `streamlit: command not found` | `venv` is not activated. | Run `source venv/bin/activate` or `./venv/bin/streamlit run app.py`. |
-# Chatbot
